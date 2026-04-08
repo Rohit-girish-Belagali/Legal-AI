@@ -1,40 +1,34 @@
 {
     "0": [
         {
-            "text": "UNION DENTAL CORP.,",
-            "probability": 0.4897991983301492,
-            "start_logit": 3.7121334075927734,
-            "end_logit": 3.7794039249420166
-        },
-        {
-            "text": "Dr. George D. Green (the \"Business Affiliate\") and UNION DENTAL CORP.,",
-            "probability": 0.12155245885145,
-            "start_logit": 2.318483829498291,
-            "end_logit": 3.7794039249420166
-        },
-        {
-            "text": "UNION DENTAL CORP., a Florida corporation (\"UDC\")",
-            "probability": 0.11937644550011438,
-            "start_logit": 3.7121334075927734,
-            "end_logit": 2.367690324783325
-        },
-        {
-            "text": "UNION DENTAL CORP., a Florida corporation (\"UDC\") (collectively, Business Affiliate and UDC may be referred to collectively as the \"Parties\" and singularly as a (\"Party\").",
-            "probability": 0.1042962767603354,
-            "start_logit": 3.7121334075927734,
-            "end_logit": 2.2326440811157227
-        },
-        {
-            "text": "(collectively, Business Affiliate and UDC may be referred to collectively as the \"Parties\" and singularly as a (\"Party\").",
-            "probability": 0.09915726624490605,
-            "start_logit": 3.661604881286621,
-            "end_logit": 2.2326440811157227
-        },
-        {
             "text": "",
-            "probability": 0.0658183543130449,
-            "start_logit": 2.936718463897705,
-            "end_logit": 2.547722101211548
+            "probability": 0.9999839799679469,
+            "start_logit": 3.91506028175354,
+            "end_logit": 3.412215232849121
+        },
+        {
+            "text": ",2.1/:%D 6!./<J!/4!.1/.5!@?41!/#.! 3.,%.-!?5.+$%.%!;45!$1%?.</$41!,1-!<,55B$12!4@/!5.?,$5%!./<J!,/!5.,%41,A3.!/$+.!,%!",
+            "probability": 9.285920179558401e-06,
+            "start_logit": -4.437326908111572,
+            "end_logit": 0.17760717868804932
+        },
+        {
+            "text": ",1-!=#.1!1.<.%%,5BJ ! $$D ! \"#,/!/#.!3.,%.!/.5+!<,1!A.!5.1.=.-!$;!+@/@,33B!,25..-!A./=..1!/#.!&'))EG!,1-!",
+            "probability": 4.4253168536842415e-06,
+            "start_logit": -1.9529438018798828,
+            "end_logit": -3.047933340072632
+        },
+        {
+            "text": "?4%%.%%$41!4;!/#.!-.+$%.-!?5.+$%.%J ! CD ! \"#.!&'))EG!%#,336!A.;45.!2$C$12!/#.!-.+$%.-!?5.+$%.%!/4!/#.!&'))''!%#,33! +,L.!%@5.!/#,/!,33!.3.</5$<,36!%,1$/,5B!,1-!4/#.5!;$//$12%!,1-!;$>/@5.!,5.!$1!244-!",
+            "probability": 1.3536842932332082e-06,
+            "start_logit": -3.8707704544067383,
+            "end_logit": -2.3146185874938965
+        },
+        {
+            "text": "\"#,/!/#.!3.,%.!/.5+!<,1!A.!5.1.=.-!$;!+@/@,33B!,25..-!A./=..1!/#.!&'))EG!,1-!",
+            "probability": 9.551107267768939e-07,
+            "start_logit": -3.4862136840820312,
+            "end_logit": -3.047933340072632
         }
     ]
 }
